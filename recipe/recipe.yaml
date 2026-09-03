@@ -1,5 +1,5 @@
 context:
-  version: "3.0.2"
+  version: "3.0.3"
 
 package:
   name: mealpy
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/m/mealpy/mealpy-${{ version }}.tar.gz
-  sha256: 979190bd1fb3844f7be313ba333296ff0a0f0d6e825de30d203cc9f953043972
+  sha256: bc1452c31e429646e4e6a1f0b12cab536fa57547b7d4b7521285f84f6d81f8dc
 
 build:
   noarch: python
